@@ -3,43 +3,140 @@ layout: default
 title: Recc Terms of Service
 permalink: /terms.html
 ---
+
 # Recc Terms of Service
 
-Effective date: November 7, 2026
+Effective date: December 11, 2026
 
-These Terms govern your use of Recc, a mobile recording and mixing studio, provided by **Martins Osazuwa Osakue**, an independent Nigerian music producer publishing under the app name **Recc Studio** (“we”). Contact: **reccstudio@gmail.com**. “Recc Studio” is the app/brand name and does not claim to be a registered company. You must affirmatively accept these Terms in the app before creating an account or publishing content. Our Privacy Policy is available in the app and online. The app is intended for adults aged **18 or older**. You may not create an account or use social and collaboration features if you are under 18. The app records this adult self-attestation and the accepted Terms version with the account. Local age and consumer-protection laws may require additional protections.
+These Terms are an agreement between you and **Martins Osazuwa Osakue**, an independent music producer in Nigeria publishing under the app name **Recc Studio** (“we”, “us”). They cover your use of Recc, a mobile recording and mixing studio. “Recc Studio” is the app and brand name; it is not a registered company. Contact: **reccstudio@gmail.com**.
 
-## Your account and acceptable use
+By using Recc you agree to these Terms. You are also asked to accept them before you create an account or use online features. Our Privacy Policy, available in the app and online, explains how we handle information.
 
-Keep your login credentials secure and provide accurate account information. You are responsible for activity under your account. Do not use Recc to break the law, infringe another person’s rights, harass or threaten anyone, distribute malware or spam, interfere with the service, or publish deceptive, abusive, hateful, sexually exploitative, or otherwise prohibited content. We may remove content, restrict features, or suspend accounts when reasonably necessary to protect people, enforce these Terms, or comply with law. You can report a shared mix or artist profile in the app or email **reccstudio@gmail.com**. You can block an artist in the app; blocked artists are hidden from your directory and shared-mix results, and Recc prevents collaboration actions between the blocked accounts. Reports are stored for the app operator to review, and we may remove content or restrict an account where appropriate.
+## Who can use Recc
 
-## Your content and rights
+You must be **18 or older**. The app asks you to confirm this before you enter and again when you create an account. Do not use Recc if you are under 18.
 
-You retain ownership of audio, lyrics, project files, profile material, and other content you create or upload, subject to rights belonging to other people. You represent that you have the permissions needed to record, import, edit, export, and share your content. Do not upload or publish copyrighted music, lyrics, samples, performances, artwork, or other material unless you own it or have permission for the use you make of it.
+## Your account
 
-To operate Recc, you grant us a limited, non-exclusive, worldwide license to host, store, reproduce, process, transmit, and display content you submit, only as needed to provide the features you choose (including collaboration and public mix sharing), keep the service secure, and respond to reports. For public mix presets, that license includes making the preset and its displayed attribution available to Recc users. The license ends when the content is deleted or your account is deleted, except for copies retained temporarily in backups or where retention is legally required.
+You can use the studio without an account. You need one for collaboration, shared mixes, purchases and some free rewards. Give accurate information, keep your sign-in details private, and tell us if you think someone else is using your account. You are responsible for what happens under your account, unless it was used without your fault. Do not share or sell access to it.
 
-You can unpublish a shared mix. Other users may have already copied or used a preset while it was public. Do not publish private or confidential material as a public mix.
+You can delete your account in the app under **Account → Delete account**, or at **https://reccstudio.github.io/recc-account/delete-account.html**. This cannot be undone. See “If you delete your account” below for what happens to purchases.
 
-## Collaboration and moderation
+## Your music is yours
 
-You decide whether to invite collaborators and what files to share. Treat collaboration uploads as accessible to the invitees who can access that collaboration. Recc provides in-app reporting for shared mixes and artist profiles and user-blocking controls. The app operator reviews submitted reports and may remove content or restrict accounts where appropriate. Content is not reviewed before it appears.
+You keep ownership of the recordings, lyrics, songs, profile material and other content you make or upload. We do not claim any share of your songs or your royalties.
 
-## Purchases, ads, and demos
+You confirm that you have the rights or permission needed for everything you record, import, edit, export or share with Recc, including beats, samples, lyrics, performances, reference songs and images. “Match a song I like” uses a song you choose only as a guide for sound; it does not give you any rights in that song.
 
-In the current demo build, purchase and rewarded-ad screens are demonstrations only. They do not process payments or deliver real advertisements. Do not rely on demo entitlements as purchases. If paid products or ads are enabled in a production release, the in-app purchase terms, prices, renewals (if any), refunds, and ad disclosures shown at that time will apply and will be updated here.
+To run the features you choose, you give us a limited, non-exclusive, worldwide, royalty-free permission to host, store, copy, process, send and display the content you submit to our online features. We may use it only to provide those features, keep Recc secure, respond to reports and comply with law. This permission ends when the content or your account is deleted, except for backup copies kept for a limited time and anything the law requires us to keep.
 
-## The app and service
+## Beats in the beat library
 
-We grant you a personal, limited, non-transferable, revocable license to use Recc for lawful purposes. You may not copy or distribute the app except where applicable law permits. We may update, suspend, or discontinue parts of the service. Keep backup copies of important local projects and exports.
+Beats that come with Recc or from its online beat library belong to their producers. They are not sold to you and are not included in Pro.
 
-## Disclaimers and liability
+- **Before you buy a license** you may listen to these beats and use them inside Recc to write, record and try ideas. You may not release or sell a song that uses them, or record or copy them out of the app.
+- **A beat license** is a one-time purchase for one song (one Recc project). It lets you export and share that song with the beat, and release, perform and earn from that finished song.
+- The license is **non-exclusive**: other people can license and use the same beat. It does not transfer the copyright in the beat.
+- You may not sell, give away or license the beat on its own, use it in another song without another license, claim that you made it, or register the beat itself, alone or inside your song, in a way that lets you claim other people's songs that use it (for example in YouTube Content ID).
+- Credit the producer by the name shown in the app where credits are normally given.
 
-Audio processing may change a working copy; preserve originals and exports. Recc is provided as available, subject to any consumer guarantees that apply by law. Nothing in these Terms excludes or limits a right, remedy, or liability that cannot legally be excluded. Where the law allows a limit, Recc's responsibility is limited to losses directly caused by its breach of these Terms or failure to use reasonable care. These limits do not apply to fraud, deliberate misconduct, or other liability that cannot lawfully be limited.
+Songs you made with beats you imported yourself are covered by your own agreement with that beat's producer, not by us.
 
-## Changes and contact
+## Sharing and collaboration
 
-We may update these Terms and will provide notice where required. Continued use after the effective date of updated Terms means acceptance where permitted by law. Questions, copyright complaints, and legal notices: **reccstudio@gmail.com**. Include the link to the content, a description of the copyrighted work or concern, your contact details, and a statement that your report is accurate.
+- You choose whom to invite and what to send. Anyone who receives your tracks may be able to keep a copy, so share only with people you trust.
+- The song's owner decides whether a collaborator may export the song. Inviting or joining someone does not by itself transfer ownership or decide credits or payment. Agree on those between yourselves; we are not part of that agreement and do not settle these disputes.
+- Songs and recordings wait in the cloud only for a limited time (currently 48 hours for tracks sent to a collaborator and 14 days for recordings sent back) and are then deleted. Recc is not a storage or backup service.
+- If you publish a mix, other Recc users may view, use and copy its settings, and your artist name is shown with it. You can unpublish it at any time, but people who already used it keep their copy. Do not publish anything private.
+- We may limit invites, file sizes and transfers, and pause collaboration when storage is full.
 
-These Terms are governed by the laws of the Federal Republic of Nigeria, without limiting any mandatory consumer or data-protection rights that apply where you live. Disputes may be brought before a court with jurisdiction under applicable law. Nothing here prevents a consumer from using a mandatory local forum or remedy.
+## What is not allowed
 
+Do not use Recc to:
+
+- break the law, or infringe someone's copyright, privacy or other rights;
+- harass, threaten or impersonate anyone, or share hateful, abusive, deceptive or sexually exploitative content, or anything that sexualizes or harms minors;
+- send spam or malware, or collect other users' information;
+- attack, overload or try to get around the security of our services;
+- get around ads, voice tags, licenses, purchases, free-use limits or phone limits, including by using a changed copy of the app;
+- copy, resell or reverse engineer the app, except where the law gives you that right.
+
+## Reports, blocking and moderation
+
+You can report an artist or a shared mix in the app, or email **reccstudio@gmail.com**. You can block an artist: they are then hidden from you, and neither of you can send the other invites, songs or recordings. Content is not checked before it appears. We review reports and may remove content, limit features, or suspend or close accounts where reasonably needed to protect people, enforce these Terms or follow the law. Where we can, we will tell you why. If you think we made a mistake, email us and we will look again.
+
+**Copyright complaints:** email **reccstudio@gmail.com** with your contact details, the work concerned, where the material is in Recc, and a statement that your report is accurate and that you are the owner or may act for them. We may remove the material and tell the person who posted it, who can reply if they disagree. We may close accounts that repeatedly infringe.
+
+## The free version, ads and rewards
+
+The free version on Android is supported by rewarded ads from Google AdMob. You choose whether to watch one. The app tells you the reward before the ad starts, and you earn it for watching the whole ad, never for clicking it. Rewards have no cash value and cannot be transferred. At the date of these Terms:
+
+- **Exports:** one ad opens plain full-song exports for 15 minutes. Free exports start with a short Recc voice tag. You may release a song that has the tag.
+- **Mastering:** one ad masters one song with the Balanced style, up to 5 times a day.
+- **Pro effects:** one ad unlocks one Pro effect on one song until midnight UTC, up to 3 a day.
+- **Voice tag:** signed-in users can watch 3 ads in a row to remove the tag from one song for good, once a week.
+- **Share videos:** free videos need an account and an ad, are up to 30 seconds long, carry the Recc icon, and are limited each day.
+
+We may change these limits; the app shows the current ones. An ad is not always available. Where the app lets you continue without one, it will say so. Offline use or blocking ads does not earn rewards. Ads are supplied by Google and advertisers, and we are not responsible for the products or websites they link to.
+
+## Purchases
+
+On Android, purchases are sold through Google Play and need a Recc account. Before you confirm, Google Play shows the price in your currency, with any tax, and the billing period. Products may include:
+
+- **Pro monthly or yearly:** a subscription.
+- **Pro lifetime:** one payment, with no renewals. “Lifetime” means for as long as we offer Recc.
+- **Master credits (one or five):** each credit masters one song in any style. A credit is used only when the export succeeds. Credits do not expire while your account exists.
+- **Beat license:** for one song, as described above.
+- **Voice tag removal:** for one song, for good.
+
+Pro gives you exports with no ads and no voice tag, every Pro effect and mastering style, stems, your own Auto Mix styles, and full-song share videos with your own cover. Beat licenses are not included. One-song products stay with the song they were bought for and cannot be moved to another. Purchases belong to the Recc account that made them and cannot be transferred or exchanged for cash.
+
+**Subscriptions renew automatically** at the price shown, every month or year, until you cancel. Cancel at any time in Google Play (Subscriptions); uninstalling Recc or deleting your Recc account does not cancel. After you cancel, Pro stays on until the end of the time you paid for. If you are offered a free trial or a special first price, the app and Google Play show how long it lasts and what you pay after it. Unless you cancel before it ends, you are charged that price. Trials and special prices are only for people Google Play or the app shows them to. If you buy lifetime Pro while you have a subscription, cancel the subscription in Google Play so that you are not charged again. Google Play will tell you about price changes and ask you to agree where that is required.
+
+**Refunds** are handled under Google Play's rules and any rights the law gives you, including any right to withdraw from a purchase. If something you paid for does not work, contact us as well and we will try to fix it. When a purchase is refunded or charged back, what it unlocked stops, and its unused credits are cancelled.
+
+## Pro on your phones
+
+Pro is for the person who owns the account and works on up to two phones at a time. When you use a new phone, Pro moves to it and stops on the phone you have not used for longest. Pro can move between phones up to three times in any 30 days; after that it stays on the phones that have it until it can move again. A phone signed in to the Google Play account that bought Pro can normally still get it, within fair limits. If you are stuck, contact us and we will help.
+
+Pro works without internet for up to 30 days, after which the app must go online once to confirm it. App versions that are too old to support these rules stop unlocking Pro after a transition period; update the app to keep using it. We may check with Google Play that your copy of Recc is the real one, and Pro may not work in a changed copy.
+
+## If you delete your account
+
+Deleting your account deletes our record of your purchases. Unused master credits are lost, and voice tag removals cannot be restored. A beat license you bought stays valid for the song you bought it for, so keep your Google Play receipt as proof. An active Pro purchase can normally be restored to a new Recc account on a phone signed in to the Google Play account that paid. Deleting your account does not cancel a subscription or give a refund.
+
+## The app and your files
+
+We give you a personal, limited, non-transferable, revocable permission to use Recc on your own devices under these Terms. Recc and its name, design, effects and software belong to us or our licensors. Some parts are open-source software covered by their own licenses, and nothing here limits your rights under them.
+
+Your songs are stored on your phone. If you uninstall Recc, clear its data, or lose the phone, they can be lost, and we cannot bring them back. **Keep your own copies** with the project backup and export features. Backup files are not encrypted, so keep them somewhere private.
+
+We may change, add or remove features, and release updates that you need to keep online features working. If we plan to end Recc or a paid feature, we will give reasonable notice where we can, and you keep any refund rights the law gives you.
+
+Recc uses other services, including Google Play, Google and Apple sign-in, AdMob, Supabase and Cloudflare. Their own terms apply to your use of them, and Google or Apple is not responsible for Recc or its support.
+
+## Disclaimers and responsibility
+
+Recc is provided “as is” and “as available”. We work to keep it reliable, but we do not promise that it will never fail, that every phone or headset will have the same sound or delay, or that a song will meet the rules of a streaming service or reach any result. Mastering, pitch, Auto Mix and other tools give suggestions: listen before you release. Playing audio loudly, especially in headphones, can damage your hearing.
+
+As far as the law allows, we are not responsible for lost recordings, lost profits or indirect losses, for what other users do, or for events outside our reasonable control, and our total responsibility to you is limited to the greater of what you paid us for Recc in the 12 months before the problem and 50 US dollars.
+
+**Nothing in these Terms takes away a right or remedy that the law does not let us exclude**, including your consumer rights, or limits responsibility for fraud, deliberate misconduct, or death or injury caused by negligence. Some places do not allow some of these limits, so they may not apply to you.
+
+## Ending this agreement
+
+You can stop using Recc at any time. We may suspend or end your access if you seriously or repeatedly break these Terms, if your use puts others or the service at risk, or if the law requires it. Where it is reasonable, we will warn you first. Parts that by their nature should continue, such as ownership, beat licenses, disclaimers and disputes, continue after the agreement ends.
+
+## Changes to these Terms
+
+We may update these Terms, for example when features or laws change. We will change the date at the top and, for important changes, tell you in the app or by another suitable way before they apply, and ask you to accept again where needed. If you do not agree, stop using Recc and cancel any subscription. Changes do not reduce what you already paid for without a remedy the law gives you.
+
+## Law and disputes
+
+Please email us first; most problems can be solved that way. These Terms are governed by the laws of the Federal Republic of Nigeria, and disputes may be brought before a court with jurisdiction. If you are a consumer, you keep the protection of the mandatory laws of the country where you live, and you may use its courts where those laws allow.
+
+If one part of these Terms cannot be enforced, the rest still applies.
+
+## Contact
+
+Questions, copyright complaints and legal notices: **reccstudio@gmail.com**
