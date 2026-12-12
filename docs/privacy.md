@@ -6,7 +6,7 @@ permalink: /privacy.html
 
 # Recc Privacy Policy
 
-Effective date: December 11, 2026
+Effective date: December 12, 2026
 
 This Privacy Policy explains how **Martins Osazuwa Osakue**, an independent music producer in Nigeria publishing the app under the name **Recc Studio** (“we”, “us”), handles information when you use Recc, a mobile recording and mixing studio (“Recc” or the “app”). We decide how and why this information is used (we are the “data controller”). Recc Studio is the app and brand name; it is not a registered company. Privacy and support contact: **reccstudio@gmail.com**.
 
@@ -30,11 +30,14 @@ This Privacy Policy explains how **Martins Osazuwa Osakue**, an independent musi
 - **Free-use limits:** if you are signed in, we store how many free masters, effect unlocks, share videos and tag removals you have used, with the dates and, where the reward belongs to one song, its project ID.
 - **Pro phones:** if your account has Pro, we store a one-way code (hash) made from your account ID and your phone's Android ID, the phone's model name, which phone's Google Play account bought Pro, when each was first and last used with Pro, and when Pro moved between phones. We use this only to apply the limit on how many phones one Pro account works on. The Android ID itself is not sent to us. We also ask Google Play (Play Integrity) whether the app on your phone is the real one from Google Play, and keep Google's answer with that code and the dates.
 - **Notifications:** if notifications are available on your phone, we store a Firebase notification address for it, its platform (Android or iOS) and your notification choices, even if you are not signed in. If you are signed in, it is linked to your account. We also keep a record of reminders already sent so they are not repeated. Notification text, such as an artist's or song's name, passes through Google's Firebase Cloud Messaging. Song reminders, the weekly recap and plan reminders are planned on your phone; the recordings they count stay there.
-- **Technical and security information:** when the app connects to our services, our providers receive your IP address and basic request and device details, and keep them in their logs for a limited time. To stop abuse of collaboration, we also keep a one-way code made from your IP address, and a count of requests, for minutes at a time. Before telling you that ads are blocked, the app may check from your phone whether it can reach Google's ad servers and common websites; the result is not sent to us.
+- **Technical and security information:** when the app connects to our services, our providers receive your IP address and basic request and device details, and keep them in their logs for a limited time. To stop abuse of collaboration, support messages and usage reports, we also keep a one-way code made from your IP address, and a count of requests, for minutes at a time. Before telling you that ads are blocked, the app may check from your phone whether it can reach Google's ad servers and common websites; the result is not sent to us.
 - **Advertising data (Android):** see “Ads” below.
-- **Support:** what you write when you email us.
+- **Usage and crash reports:** while **Settings → Privacy → Share usage and crash reports** is on (it is on unless you turn it off), the app sends us which features are used (for example that a take was saved, an export finished, the Pro screen was opened or which effect was applied), crash and error details, the app version, and your phone's model and Android version. These carry a random ID made for this install of the app and, if you are signed in, your account ID. They never include your recordings, lyrics, song names or what you type.
+- **Ad income (Android):** for each ad shown, the amount Google says it paid for that ad, with the same random install ID.
+- **Support:** what you write when you email us or use **Account → Report a problem**, our replies, and the app version and phone model sent with your message.
+- **Codes and gifts:** which promo code you used and when, and Pro time we gave you.
 
-Recc does not ask for your phone's GPS location, contacts, or access to your whole photo library, and does not contain a separate analytics or crash-reporting SDK.
+Recc does not ask for your phone's GPS location, contacts, or access to your whole photo library, and does not contain a third-party analytics or crash-reporting SDK; its own usage and crash reports are described above.
 
 ## Microphone, files and camera
 
@@ -52,6 +55,7 @@ Recc's Android app uses the Google Mobile Ads SDK (AdMob) to show rewarded ads t
 
 - **To provide Recc** (to perform our agreement with you): accounts, the artist directory, collaboration, shared mixes, purchases, rewards, notifications about your collaborations, and support.
 - **To keep Recc safe and fair** (our legitimate interests, and those of our users): preventing fraud and abuse, applying free-use and Pro phone limits, reviewing reports, and fixing problems.
+- **To improve Recc** (our legitimate interests): finding and fixing crashes, seeing which features are used, and understanding sales, ad income and costs. You can turn usage and crash reports off at any time in Settings.
 - **With your consent, where the law requires it:** microphone access, notifications, news and offers, and personalized ads or ad storage. You can withdraw consent at any time; this does not affect what was done before.
 - **To meet legal duties:** tax, accounting, consumer, data-protection and lawful requests.
 
@@ -75,6 +79,8 @@ We do not sell personal information for money. Some US state laws treat the shar
 - **Tracks of a shared song:** removed from our cloud storage when the recipient's app confirms it has them, or 48 hours after the song was last sent.
 - **Recordings sent back to a song's owner:** removed when the owner accepts or rejects them, or after 14 days. Collaboration audio is also removed when the owner deletes the song in the app or removes the collaborator. Clean-up runs regularly, so removal can take a little longer. Links to these files work for 15 minutes.
 - **Shared mixes:** until you unpublish them, we remove them, or the author's account is deleted.
+- **Usage events and crash reports:** 180 days. Ad income records: about 13 months.
+- **Support messages:** while the account they belong to exists, or, if you were signed out, until you ask us to remove them.
 - **Daily free-use counts:** about a week. Tag removals are kept with your account, because they are permanent for that song.
 - **Account, profile, purchase, Pro phone, block and report records:** while the accounts they belong to exist. They are deleted with the account.
 - **Notification address of a phone:** until it is replaced, the account it is linked to is deleted, or Firebase tells us it no longer works. Email us to have it removed earlier.
@@ -87,8 +93,9 @@ We use encrypted connections, access rules that limit each account to its own da
 ## Your choices and rights
 
 - **Edit or hide:** change your profile, switch off “Open to collabs”, unpublish mixes, and block artists in the app.
+- **Usage and crash reports:** turn them off in **Settings → Privacy**. Nothing more is collected from then on.
 - **Permissions and notifications:** turn each kind of notification on or off in **Settings → Notifications**, including news and offers, and control microphone and notification permission in your phone's settings.
-- **Delete your account:** in the app under **Account → Delete account**, or on the web at **https://reccstudio.github.io/recc-account/delete-account.html**. If you cannot sign in, email us from the address on your account. This deletes your account, profile and photo, shared mixes, collaboration records and cloud audio, purchase records held by us, Pro phone records and free-use records, subject to the limits above. It does not delete songs on your phone or copies other people already have, and it does not cancel a Google Play subscription: cancel that in Google Play first.
+- **Delete your account:** in the app under **Account → Delete account**, or on the web at **https://reccstudio.github.io/recc-account/delete-account.html**. If you cannot sign in, email us from the address on your account. This deletes your account, profile and photo, shared mixes, collaboration records and cloud audio, purchase records held by us, Pro phone records, free-use records, support messages and promo code records, and unlinks usage and crash reports from you, subject to the limits above. It does not delete songs on your phone or copies other people already have, and it does not cancel a Google Play subscription: cancel that in Google Play first.
 
 Depending on where you live, including under the Nigeria Data Protection Act 2023, the EU and UK GDPR, and some US state laws, you may have the right to be told about, see, correct, delete, restrict or object to the use of your information, to receive a copy you can take elsewhere, and to withdraw consent. Email **reccstudio@gmail.com** to use these rights. We may need to confirm that the account is yours. We answer within 30 days unless the law sets a different time, and we will not treat you worse for asking. You can also complain to your data-protection authority; in Nigeria this is the Nigeria Data Protection Commission (https://ndpc.gov.ng).
 
