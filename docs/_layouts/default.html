@@ -3,30 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10131f">
-  <title>{{ page.title }} · Recc</title>
+  <meta name="theme-color" content="#0a0a0b">
+  <title>{{ page.title }} | Recc Studio</title>
+  {% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
+  <link rel="canonical" href="https://reccstudio.github.io{{ page.url }}">
+  <link rel="icon" type="image/png" href="/img/icon.png">
+  <meta property="og:site_name" content="Recc Studio">
+  <meta property="og:title" content="{{ page.title }}">
+  <meta property="og:url" content="https://reccstudio.github.io{{ page.url }}">
+  <meta property="og:image" content="https://reccstudio.github.io/img/share.png">
   <style>
-    :root { color-scheme: dark; --ink:#f7f5ff; --muted:#b7b5c9; --lime:#c9fa62; --panel:#1a1d2c; }
+    :root { color-scheme:dark; --ink:#f5f5f6; --muted:#b4b4bb; --link:#ff6a73; --line:#2a2a2e; }
     * { box-sizing:border-box; }
-    body { margin:0; background:radial-gradient(ellipse at 80% 5%,#332b5b 0,transparent 36rem),#10131f; color:var(--ink); font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
-    main { width:min(820px, calc(100% - 40px)); margin:auto; }
-    header { padding:26px 0; border-bottom:1px solid #303248; }
-    header a { color:var(--ink); font-size:1.35rem; font-weight:800; letter-spacing:-.06em; text-decoration:none; }
-    header span { color:var(--lime); }
-    article { padding:45px 0 70px; }
-    h1,h2,h3 { line-height:1.2; letter-spacing:-.035em; }
-    h1 { font-size:clamp(2rem,6vw,3rem); }
-    h2 { margin-top:2em; font-size:1.35rem; }
-    p,li { color:#d3d1df; }
-    a { color:var(--lime); text-underline-offset:3px; overflow-wrap:anywhere; }
-    footer { border-top:1px solid #303248; padding:20px 0 34px; color:var(--muted); font-size:.9rem; }
+    body { margin:0; background:radial-gradient(ellipse at 85% 0,#4a0d13 0,transparent 30rem),#0a0a0b; color:var(--ink); font:17px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { width:min(760px,calc(100% - 40px)); margin:auto; }
+    header { padding:22px 0; border-bottom:1px solid var(--line); }
+    header a { display:flex; align-items:center; gap:12px; color:var(--ink); font-size:1.15rem; font-weight:750; text-decoration:none; }
+    header img { width:40px; height:40px; border-radius:10px; }
+    article { padding:40px 0 60px; }
+    h1,h2,h3 { line-height:1.2; letter-spacing:-.03em; }
+    h1 { font-size:clamp(2rem,6vw,3rem); text-wrap:balance; }
+    h2 { margin-top:2em; font-size:1.4rem; }
+    p,li { color:#d2d2d7; }
+    a { color:var(--link); text-underline-offset:3px; overflow-wrap:anywhere; }
+    a.btn { display:inline-block; background:#d90f1d; color:#fff; font-weight:700; text-decoration:none; padding:14px 24px; border-radius:12px; }
+    footer { border-top:1px solid var(--line); padding:20px 0 34px; color:var(--muted); font-size:.92rem; }
   </style>
 </head>
 <body>
   <main>
-    <header><a href="./">recc<span>.</span></a></header>
+    <header><a href="/"><img src="/img/icon.png" alt="" width="40" height="40">Recc Studio</a></header>
     <article>{{ content }}</article>
-    <footer><a href="./">Back to Recc</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms</a></footer>
+    <footer><a href="/">Recc Studio home</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></footer>
   </main>
 </body>
 </html>

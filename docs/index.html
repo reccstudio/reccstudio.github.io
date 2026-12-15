@@ -3,52 +3,108 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10131f">
-  <meta name="description" content="Recc is a mobile recording and mixing studio for capturing ideas, shaping your sound, and collaborating with other artists.">
-  <title>Recc — Make room for your sound</title>
+  <meta name="theme-color" content="#0a0a0b">
+  <title>Recc Studio: Record, Mix and Master Songs on Android</title>
+  <meta name="description" content="Recc Studio is an Android app for recording vocals over a beat, then mixing and mastering the song on your phone. Free to download on Google Play.">
+  <link rel="canonical" href="https://reccstudio.github.io/">
+  <link rel="icon" type="image/png" href="/img/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Recc Studio">
+  <meta property="og:title" content="Recc Studio: Record, Mix and Master Songs on Android">
+  <meta property="og:description" content="Record vocals over a beat, then mix and master the song on your phone.">
+  <meta property="og:url" content="https://reccstudio.github.io/">
+  <meta property="og:image" content="https://reccstudio.github.io/img/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"WebSite","name":"Recc Studio","alternateName":["Recc","Recc Studio: Record & Mix"],"url":"https://reccstudio.github.io/"},
+    {"@type":"MobileApplication","name":"Recc Studio: Record & Mix","alternateName":"Recc Studio","operatingSystem":"Android","applicationCategory":"MultimediaApplication","description":"Record vocals over a beat, then mix and master the song on your phone.","url":"https://reccstudio.github.io/","installUrl":"https://play.google.com/store/apps/details?id=com.reccstudio.recc","image":"https://reccstudio.github.io/img/icon.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"sameAs":["https://play.google.com/store/apps/details?id=com.reccstudio.recc"]}
+  ]}
+  </script>
   <style>
-    :root { color-scheme: dark; --ink:#f7f5ff; --muted:#b7b5c9; --lime:#c9fa62; --purple:#9a82ff; --panel:#1a1d2c; }
+    :root { color-scheme:dark; --ink:#f5f5f6; --muted:#b4b4bb; --red:#ff1f2d; --link:#ff6a73; --line:#2a2a2e; --panel:#121214; }
     * { box-sizing:border-box; }
-    body { margin:0; background:radial-gradient(ellipse at 80% 5%,#332b5b 0,transparent 36rem),#10131f; color:var(--ink); font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
-    main { width:min(1080px, calc(100% - 40px)); margin:auto; }
-    header { display:flex; align-items:center; justify-content:space-between; padding:26px 0; }
-    .brand { font-size:1.45rem; font-weight:800; letter-spacing:-.06em; }
-    .brand span { color:var(--lime); }
-    .tag { border:1px solid #46435f; border-radius:99px; padding:7px 13px; color:var(--muted); font-size:.82rem; }
-    .hero { padding:clamp(80px,14vw,160px) 0 100px; max-width:790px; }
-    .eyebrow { color:var(--lime); text-transform:uppercase; letter-spacing:.18em; font-size:.76rem; font-weight:750; }
-    h1 { font-size:clamp(3.1rem,9vw,6.9rem); line-height:.98; letter-spacing:-.075em; margin:20px 0 26px; }
-    h1 em { color:var(--lime); font-style:normal; }
-    .intro { color:var(--muted); font-size:clamp(1.05rem,2vw,1.3rem); max-width:630px; }
-    .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; padding:0 0 100px; }
-    .card { background:linear-gradient(145deg,#202337,#171a27); border:1px solid #303248; border-radius:18px; padding:24px; }
-    .card b { display:block; color:var(--lime); font-size:1.05rem; margin-bottom:8px; }
-    .card p { color:var(--muted); margin:0; }
-    .note { border-left:2px solid var(--purple); padding:4px 0 4px 18px; color:var(--muted); max-width:760px; margin:0 0 100px; }
-    footer { border-top:1px solid #303248; padding:25px 0 38px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; color:var(--muted); font-size:.9rem; }
-    a { color:var(--lime); text-underline-offset:3px; }
-    footer a { margin-left:18px; }
-    @media(max-width:520px) { .tag { display:none; } footer { display:block; } footer nav { margin-top:10px; } footer a { margin:0 18px 0 0; } }
+    body { margin:0; background:radial-gradient(ellipse at 85% 0,#4a0d13 0,transparent 34rem),#0a0a0b; color:var(--ink); font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main,header,footer { width:min(1080px,calc(100% - 40px)); margin:auto; }
+    header { display:flex; align-items:center; gap:12px; padding:22px 0; font-weight:750; font-size:1.15rem; }
+    header img { width:40px; height:40px; border-radius:10px; }
+    h1 { font-size:clamp(2.3rem,7.4vw,4.6rem); line-height:1.04; letter-spacing:-.045em; margin:0 0 22px; text-wrap:balance; }
+    h2 { font-size:clamp(1.6rem,4vw,2.2rem); line-height:1.15; letter-spacing:-.03em; margin:0 0 14px; }
+    h3 { margin:0 0 6px; font-size:1.1rem; }
+    p { color:var(--muted); margin:0 0 16px; max-width:640px; }
+    a { color:var(--link); text-underline-offset:3px; }
+    .hero { padding:clamp(40px,8vw,90px) 0 70px; }
+    .hero p { font-size:1.15rem; }
+    .btn { display:inline-block; background:#d90f1d; color:#fff; font-weight:700; text-decoration:none; padding:15px 26px; border-radius:12px; margin-top:8px; }
+    .btn:hover { background:#b90c18; }
+    .small { font-size:.92rem; margin-top:14px; }
+    .row { display:grid; grid-template-columns:1fr 300px; gap:50px; align-items:center; padding:46px 0; border-top:1px solid var(--line); }
+    .row img { width:100%; height:auto; border-radius:20px; border:1px solid var(--line); display:block; }
+    section.plain { padding:46px 0; border-top:1px solid var(--line); }
+    ul { color:var(--muted); padding-left:20px; margin:0; max-width:640px; }
+    li { margin-bottom:6px; }
+    .faq h3 { margin-top:22px; }
+    footer { border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:.92rem; }
+    footer a { margin-right:16px; display:inline-block; }
+    @media(max-width:720px) { .row { grid-template-columns:1fr; gap:26px; } .row img { max-width:280px; margin:auto; } }
   </style>
 </head>
 <body>
+  <header><img src="/img/icon.png" alt="" width="40" height="40">Recc Studio</header>
   <main>
-    <header><div class="brand">recc<span>.</span></div><div class="tag">A mobile recording studio</div></header>
     <section class="hero">
-      <div class="eyebrow">Your next idea starts here</div>
-      <h1>Make room<br>for your <em>sound.</em></h1>
-      <p class="intro">Recc is a mobile recording and mixing studio for artists who want to capture a thought, shape a track, and bring collaborators into the process.</p>
+      <h1>Record, mix and master your song on your phone</h1>
+      <p>Recc Studio is an Android app for singers and rappers. Record your vocals over a beat, fix the pitch, mix, master, and save the finished song.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.reccstudio.recc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhome_top">Get Recc Studio on Google Play</a>
+      <p class="small">Free to download. Contains ads. Some features need Recc Pro.</p>
     </section>
-    <section class="features" aria-label="What you can do with Recc">
-      <article class="card"><b>Record the moment</b><p>Capture vocals and musical ideas right from your phone, then keep building on your project.</p></article>
-      <article class="card"><b>Shape your mix</b><p>Arrange audio, explore sounds and effects, and export a mix when it feels ready.</p></article>
-      <article class="card"><b>Create together</b><p>Share projects with collaborators and discover mix ideas from the Recc community.</p></article>
+
+    <section class="row">
+      <div>
+        <h2>Record vocals over a beat</h2>
+        <p>Import your own beat or pick one in the app, then record each part on its own track: lead vocal, harmonies, ad-libs.</p>
+        <ul><li>Lyrics stay on screen while you record</li><li>Move, trim and split your takes</li><li>Works without internet, and your projects stay on your phone</li></ul>
+        <p class="small"><a href="/record-vocals-on-android.html">How to record vocals on an Android phone</a></p>
+      </div>
+      <img src="/img/record.jpg" width="540" height="960" loading="lazy" alt="Recc Studio showing a beat, lead vocal, harmony and ad-libs on separate tracks">
     </section>
-    <p class="note">Recc is designed for adults aged 18 and over. Your local recordings stay on your device unless you choose a sharing or collaboration feature. Read our privacy policy for details about information and cloud features.</p>
-    <footer>
-      <span>© 2026 Recc Studio · Questions? <a href="mailto:reccstudio@gmail.com">reccstudio@gmail.com</a></span>
-      <nav aria-label="Legal"><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a></nav>
-    </footer>
+
+    <section class="row">
+      <div>
+        <h2>Mix it yourself, or use Auto Mix</h2>
+        <p>Auto Mix tunes your voice, balances it with the beat and lists what it changed. You can also set every effect by hand and hear it while the song plays.</p>
+        <ul><li>Pitch correction and a Pitch Editor for single notes</li><li>EQ, compressor, reverb, delay, de-esser and saturation</li><li>Noise reduction, noise gate, de-breath and de-click</li></ul>
+        <p class="small"><a href="/mix-vocals-on-android.html">How to mix vocals on an Android phone</a></p>
+      </div>
+      <img src="/img/mix.jpg" width="540" height="960" loading="lazy" alt="Auto Mix result in Recc Studio with a before and after switch">
+    </section>
+
+    <section class="row">
+      <div>
+        <h2>Master and export</h2>
+        <p>Choose a mastering style for your song, or match the sound of a song you like. Then export it as WAV or MP3.</p>
+        <ul><li>Smart Master, Streaming, Balanced, Loud and other styles</li><li>Export stems to finish the mix somewhere else</li><li>Make a short video for TikTok, Reels or WhatsApp Status</li></ul>
+        <p class="small"><a href="/master-a-song-on-android.html">How to master a song on an Android phone</a></p>
+      </div>
+      <img src="/img/master.jpg" width="540" height="960" loading="lazy" alt="Mastering styles in Recc Studio: Smart Master, Streaming, Balanced and Loud">
+    </section>
+
+    <section class="plain faq">
+      <h2>Questions</h2>
+      <h3>Is Recc Studio free?</h3>
+      <p>It is free to download and use, with ads. Some effects, mastering styles and other features need Recc Pro, a paid upgrade.</p>
+      <h3>Do I need an account?</h3>
+      <p>No. You can record, mix and export without one. An account is for online features such as working with other artists.</p>
+      <h3>Is there an iPhone version?</h3>
+      <p>Not yet. Recc Studio is on Android now, and an iPhone version is being made.</p>
+      <h3>Is Recc Studio for making beats?</h3>
+      <p>No. It is for recording, mixing and mastering a song. Bring your own beat or pick one in the app.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.reccstudio.recc&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhome_bottom">Get Recc Studio on Google Play</a>
+    </section>
   </main>
+  <footer>
+    <p>© 2026 Recc Studio. Recc is designed for adults aged 18 and over.</p>
+    <nav aria-label="Footer"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:reccstudio@gmail.com">reccstudio@gmail.com</a></nav>
+  </footer>
 </body>
 </html>
