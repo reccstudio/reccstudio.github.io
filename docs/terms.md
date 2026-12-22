@@ -58,7 +58,7 @@ Do not use Recc to:
 - harass, threaten or impersonate anyone, or share hateful, abusive, deceptive or sexually exploitative content, or anything that sexualizes or harms minors;
 - send spam or malware, or collect other users' information;
 - attack, overload or try to get around the security of our services;
-- get around ads, voice tags, licenses, purchases, free-use limits or phone limits, including by using a changed copy of the app;
+- get around ads, licenses, purchases, free-use limits or phone limits, including by using a changed copy of the app;
 - copy, resell or reverse engineer the app, except where the law gives you that right.
 
 ## Reports, blocking and moderation
@@ -72,10 +72,9 @@ You can report an artist or a shared mix in the app, or email **reccstudio@gmail
 The free version on Android is supported by rewarded ads from Google AdMob. You choose whether to watch one. The app tells you the reward before the ad starts, and you earn it for watching the whole ad, never for clicking it. Rewards have no cash value and cannot be transferred. At the date of these Terms:
 
 - **New artists:** in app versions that offer it, your first plain export and your first Balanced master need no ad, and every Pro effect is free on your first song for 3 days, exporting included, starting when you first use one. After that, the song still opens and plays with its Pro effects, but exporting or sharing it with them needs Pro or, for each effect, an ad. You can export it without them. This is once per person, needs an internet connection to start, and is not for people who used Recc before it was introduced.
-- **Exports:** one ad opens plain full-song exports for a short time. Free exports start with a short Recc voice tag. You may release a song that has the tag.
+- **Exports:** one ad opens plain full-song exports for a short time. Newer versions of the app add no voice tag. In older versions, free exports start with a short Recc voice tag, which can be removed from a song in the app. You may release a song that has the tag.
 - **Mastering:** one ad masters one song with the Balanced style, up to a daily limit.
 - **Pro effects:** one ad unlocks one Pro effect on one song until midnight UTC, up to a daily limit.
-- **Voice tag:** signed-in users can watch a few ads in a row to remove the tag from one song for good, once a week.
 - **Share videos:** free videos need an account and an ad, are up to 30 seconds long, carry the Recc icon, and are limited each day.
 
 The app shows the current limits, and we may change them. An ad is not always available. Where the app lets you continue without one, it will say so. Offline use or blocking ads does not earn rewards. Ads are supplied by Google and advertisers, and we are not responsible for the products or websites they link to.
@@ -88,9 +87,10 @@ On Android, purchases are sold through Google Play and need a Recc account. Befo
 - **Pro lifetime:** one payment, with no renewals. “Lifetime” means for as long as we offer Recc.
 - **Master credits (one or five):** each credit masters one song in any style. A credit is used only when the export succeeds. Credits do not expire while your account exists.
 - **Beat license:** for one song, as described above.
-- **Voice tag removal:** for one song, for good.
 
-Pro gives you exports with no ads and no voice tag, every Pro effect and mastering style, stems, your own Auto Mix styles, and full-song share videos with your own cover. Beat licenses are not included. One-song products stay with the song they were bought for and cannot be moved to another. Purchases belong to the Recc account that made them and cannot be transferred or exchanged for cash.
+Voice tag removals bought in older app versions stay with their song for good.
+
+Pro gives you exports with no ads, every Pro effect and mastering style, stems, your own Auto Mix styles, and full-song share videos with your own cover. Beat licenses are not included. One-song products stay with the song they were bought for and cannot be moved to another. Purchases belong to the Recc account that made them and cannot be transferred or exchanged for cash.
 
 **Subscriptions renew automatically** at the price shown, every month or year, until you cancel. Cancel at any time in Google Play (Subscriptions); uninstalling Recc or deleting your Recc account does not cancel. After you cancel, Pro stays on until the end of the time you paid for. If you are offered a free trial or a special first price, the app and Google Play show how long it lasts and what you pay after it. Unless you cancel before it ends, you are charged that price. Trials and special prices are only for people Google Play or the app shows them to. If you buy lifetime Pro while you have a subscription, cancel the subscription in Google Play so that you are not charged again. Google Play will tell you about price changes and ask you to agree where that is required.
 
@@ -104,7 +104,7 @@ Pro works without internet for up to 30 days, after which the app must go online
 
 ## If you delete your account
 
-Deleting your account deletes our record of your purchases. Unused master credits are lost, and voice tag removals cannot be restored. A beat license you bought stays valid for the song you bought it for, so keep your Google Play receipt as proof. An active Pro purchase can normally be restored to a new Recc account on a phone signed in to the Google Play account that paid. Deleting your account does not cancel a subscription or give a refund.
+Deleting your account deletes our record of your purchases. Unused master credits are lost, and voice tag removals from older app versions cannot be restored. A beat license you bought stays valid for the song you bought it for, so keep your Google Play receipt as proof. An active Pro purchase can normally be restored to a new Recc account on a phone signed in to the Google Play account that paid. Deleting your account does not cancel a subscription or give a refund.
 
 ## The app and your files
 
@@ -141,4 +141,3 @@ If one part of these Terms cannot be enforced, the rest still applies.
 ## Contact
 
 Questions, copyright complaints and legal notices: **reccstudio@gmail.com**
-
