@@ -6,7 +6,7 @@ permalink: /terms.html
 
 # Recc Terms of Service
 
-Effective date: December 11, 2026
+Effective date: December 22, 2026
 
 These Terms are an agreement between you and **Martins Osazuwa Osakue**, an independent music producer in Nigeria publishing under the app name **Recc Studio** (“we”, “us”). They cover your use of Recc, a mobile recording and mixing studio. “Recc Studio” is the app and brand name; it is not a registered company. Contact: **reccstudio@gmail.com**.
 
@@ -71,6 +71,7 @@ You can report an artist or a shared mix in the app, or email **reccstudio@gmail
 
 The free version on Android is supported by rewarded ads from Google AdMob. You choose whether to watch one. The app tells you the reward before the ad starts, and you earn it for watching the whole ad, never for clicking it. Rewards have no cash value and cannot be transferred. At the date of these Terms:
 
+- **New artists:** in app versions that offer it, your first plain export and your first Balanced master need no ad, and every Pro effect is free on your first song for 3 days, starting when you first use one. After that, the song keeps the Pro effects already in it. This is once per person, needs an internet connection to start, and is not for people who used Recc before it was introduced.
 - **Exports:** one ad opens plain full-song exports for 15 minutes. Free exports start with a short Recc voice tag. You may release a song that has the tag.
 - **Mastering:** one ad masters one song with the Balanced style, up to 5 times a day.
 - **Pro effects:** one ad unlocks one Pro effect on one song until midnight UTC, up to 3 a day.
