@@ -71,14 +71,14 @@ You can report an artist or a shared mix in the app, or email **reccstudio@gmail
 
 The free version on Android is supported by rewarded ads from Google AdMob. You choose whether to watch one. The app tells you the reward before the ad starts, and you earn it for watching the whole ad, never for clicking it. Rewards have no cash value and cannot be transferred. At the date of these Terms:
 
-- **New artists:** in app versions that offer it, your first plain export and your first Balanced master need no ad, and every Pro effect is free on your first song for 3 days, starting when you first use one. After that, the song keeps the Pro effects already in it. This is once per person, needs an internet connection to start, and is not for people who used Recc before it was introduced.
-- **Exports:** one ad opens plain full-song exports for 15 minutes. Free exports start with a short Recc voice tag. You may release a song that has the tag.
-- **Mastering:** one ad masters one song with the Balanced style, up to 5 times a day.
-- **Pro effects:** one ad unlocks one Pro effect on one song until midnight UTC, up to 3 a day.
-- **Voice tag:** signed-in users can watch 3 ads in a row to remove the tag from one song for good, once a week.
+- **New artists:** in app versions that offer it, your first plain export and your first Balanced master need no ad, and every Pro effect is free on your first song for 3 days, exporting included, starting when you first use one. After that, the song still opens and plays with its Pro effects, but exporting or sharing it with them needs Pro or, for each effect, an ad. You can export it without them. This is once per person, needs an internet connection to start, and is not for people who used Recc before it was introduced.
+- **Exports:** one ad opens plain full-song exports for a short time. Free exports start with a short Recc voice tag. You may release a song that has the tag.
+- **Mastering:** one ad masters one song with the Balanced style, up to a daily limit.
+- **Pro effects:** one ad unlocks one Pro effect on one song until midnight UTC, up to a daily limit.
+- **Voice tag:** signed-in users can watch a few ads in a row to remove the tag from one song for good, once a week.
 - **Share videos:** free videos need an account and an ad, are up to 30 seconds long, carry the Recc icon, and are limited each day.
 
-We may change these limits; the app shows the current ones. An ad is not always available. Where the app lets you continue without one, it will say so. Offline use or blocking ads does not earn rewards. Ads are supplied by Google and advertisers, and we are not responsible for the products or websites they link to.
+The app shows the current limits, and we may change them. An ad is not always available. Where the app lets you continue without one, it will say so. Offline use or blocking ads does not earn rewards. Ads are supplied by Google and advertisers, and we are not responsible for the products or websites they link to.
 
 ## Purchases
 
