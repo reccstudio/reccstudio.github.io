@@ -34,8 +34,8 @@ To run the features you choose, you give us a limited, non-exclusive, worldwide,
 
 Beats that come with Recc or from its online beat library belong to their producers. They are not sold to you and are not included in Pro.
 
-- **Before you buy a license** you may listen to these beats and use them inside Recc to write, record and try ideas. You may not release or sell a song that uses them, or record or copy them out of the app.
-- **A beat license** is a one-time purchase for one song (one Recc project). It lets you export and share that song with the beat, and release, perform and earn from that finished song.
+- **Without a license** you may listen to these beats, use them inside Recc to write, record and try ideas, and export a song you recorded on them **for personal use**: to listen to it yourself and send it to people you know. The app may ask you to watch an ad first. You may not release the song on music services, sell it or earn money from it, make a share video of it or export its stems, or copy the beat out of the app without your own recording on it.
+- **A beat license** is a one-time purchase for one song (one Recc project). It lets you export and share that song with the beat in every way the app offers, and release, perform and earn from that finished song.
 - The license is **non-exclusive**: other people can license and use the same beat. It does not transfer the copyright in the beat.
 - You may not sell, give away or license the beat on its own, use it in another song without another license, claim that you made it, or register the beat itself, alone or inside your song, in a way that lets you claim other people's songs that use it (for example in YouTube Content ID).
 - Credit the producer by the name shown in the app where credits are normally given.
