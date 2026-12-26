@@ -6,9 +6,9 @@ permalink: /terms.html
 
 # Recc Terms of Service
 
-Effective date: December 23, 2026
+Effective date: December 26, 2026
 
-These Terms are an agreement between you and **Martins Osazuwa Osakue**, an independent music producer in Nigeria publishing under the app name **Recc Studio** (“we”, “us”). They cover your use of Recc, a mobile recording and mixing studio. “Recc Studio” is the app and brand name; it is not a registered company. Contact: **reccstudio@gmail.com**.
+These Terms are an agreement between you and **Martins Osazuwa Osakue** (an independent music producer in Nigeria) and **Yunusa Umar Faruk**, publishing together under the app name **Recc Studio** (“we”, “us”). They cover your use of Recc, a mobile recording and mixing studio. “Recc Studio” is the app and brand name; it is not a registered company. Contact: **reccstudio@gmail.com**.
 
 By using Recc you agree to these Terms. You are also asked to accept them before you create an account or use online features. Our Privacy Policy, available in the app and online, explains how we handle information.
 
@@ -141,4 +141,3 @@ If one part of these Terms cannot be enforced, the rest still applies.
 ## Contact
 
 Questions, copyright complaints and legal notices: **reccstudio@gmail.com**
-

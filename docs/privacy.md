@@ -8,7 +8,7 @@ permalink: /privacy.html
 
 Effective date: December 26, 2026
 
-This Privacy Policy explains how **Martins Osazuwa Osakue**, an independent music producer in Nigeria publishing the app under the name **Recc Studio** (“we”, “us”), handles information when you use Recc, a mobile recording and mixing studio (“Recc” or the “app”). We decide how and why this information is used (we are the “data controller”). Recc Studio is the app and brand name; it is not a registered company. Privacy and support contact: **reccstudio@gmail.com**.
+This Privacy Policy explains how **Martins Osazuwa Osakue** (an independent music producer in Nigeria) and **Yunusa Umar Faruk**, publishing together under the name **Recc Studio** (“we”, “us”), handles information when you use Recc, a mobile recording and mixing studio (“Recc” or the “app”). We decide how and why this information is used (we are the “data controller”). Recc Studio is the app and brand name; it is not a registered company. Privacy and support contact: **reccstudio@gmail.com**.
 
 ## The short version
 
@@ -115,5 +115,5 @@ We will update this policy when our practices change, and change the date at the
 
 ## Contact
 
-**Martins Osazuwa Osakue, independent app developer in Nigeria, publishing under Recc Studio**
+**Martins Osazuwa Osakue and Yunusa Umar Faruk, publishing together under the name Recc Studio**
 Privacy and support: **reccstudio@gmail.com**
