@@ -6,7 +6,7 @@ permalink: /terms.html
 
 # Recc Terms of Service
 
-Effective date: December 26, 2026
+Effective date: December 27, 2026
 
 These Terms are an agreement between you and **Martins Osazuwa Osakue** (an independent music producer in Nigeria) and **Yunusa Umar Faruk**, publishing together under the app name **Recc Studio** (“we”, “us”). They cover your use of Recc, a mobile recording and mixing studio. “Recc Studio” is the app and brand name; it is not a registered company. Contact: **reccstudio@gmail.com**.
 
@@ -69,7 +69,7 @@ You can report an artist or a shared mix in the app, or email **reccstudio@gmail
 
 ## The free version, ads and rewards
 
-The free version on Android is supported by rewarded ads from Google AdMob. You choose whether to watch one. The app tells you the reward before the ad starts, and you earn it for watching the whole ad, never for clicking it. Rewards have no cash value and cannot be transferred. At the date of these Terms:
+The free version is supported by rewarded ads from Google AdMob. You choose whether to watch one. The app tells you the reward before the ad starts, and you earn it for watching the whole ad, never for clicking it. Rewards have no cash value and cannot be transferred. At the date of these Terms:
 
 - **New artists:** in app versions that offer it, your first plain export and your first Balanced master need no ad, and every Pro effect is free for your first 3 exports or videos that have Pro effects in them. An ad may still be needed to export, as for any free export. After that, your songs still open and play with their Pro effects, but exporting or sharing them with those effects needs Pro or, for each effect, an ad. You can export them without the effects. This is once per person, needs an internet connection, and is not for people who used Recc before it was introduced.
 - **Exports:** one ad opens plain full-song exports for a short time. Newer versions of the app add no voice tag. In older versions, free exports start with a short Recc voice tag, which can be removed from a song in the app. You may release a song that has the tag.
@@ -81,7 +81,7 @@ The app shows the current limits, and we may change them. An ad is not always av
 
 ## Purchases
 
-On Android, purchases are sold through Google Play and need a Recc account. Before you confirm, Google Play shows the price in your currency, with any tax, and the billing period. Products may include:
+Purchases are sold through Google Play on Android and the App Store on iPhone (“your app store” below), and need a Recc account. Before you confirm, your app store shows the price in your currency, with any tax, and the billing period. Products may include:
 
 - **Pro monthly or yearly:** a subscription.
 - **Pro lifetime:** one payment, with no renewals. “Lifetime” means for as long as we offer Recc.
@@ -92,19 +92,19 @@ Voice tag removals bought in older app versions stay with their song for good.
 
 Pro gives you exports with no ads, every Pro effect and mastering style, stems, your own Auto Mix styles, and full-song share videos with your own cover. Beat licenses are not included. One-song products stay with the song they were bought for and cannot be moved to another. Purchases belong to the Recc account that made them and cannot be transferred or exchanged for cash.
 
-**Subscriptions renew automatically** at the price shown, every month or year, until you cancel. Cancel at any time in Google Play (Subscriptions); uninstalling Recc or deleting your Recc account does not cancel. After you cancel, Pro stays on until the end of the time you paid for. If you are offered a free trial or a special first price, the app and Google Play show how long it lasts and what you pay after it. Unless you cancel before it ends, you are charged that price. Trials and special prices are only for people Google Play or the app shows them to. If you buy lifetime Pro while you have a subscription, cancel the subscription in Google Play so that you are not charged again. Google Play will tell you about price changes and ask you to agree where that is required.
+**Subscriptions renew automatically** at the price shown, every month or year, until you cancel. Cancel at any time in Google Play (Subscriptions) or, on iPhone, in Settings → your name → Subscriptions, whichever you bought it from. On iPhone, cancel at least 24 hours before the renewal date or the end of a free trial. Uninstalling Recc or deleting your Recc account does not cancel. After you cancel, Pro stays on until the end of the time you paid for. If you are offered a free trial or a special first price, the app and your app store show how long it lasts and what you pay after it. Unless you cancel before it ends, you are charged that price. Trials and special prices are only for people your app store or the app shows them to. If you buy lifetime Pro while you have a subscription, cancel the subscription in the store you bought it from so that you are not charged again. Your app store will tell you about price changes and ask you to agree where that is required.
 
-**Refunds** are handled under Google Play's rules and any rights the law gives you, including any right to withdraw from a purchase. If something you paid for does not work, contact us as well and we will try to fix it. When a purchase is refunded or charged back, what it unlocked stops, and its unused credits are cancelled.
+**Refunds** are handled by the store you bought from (on iPhone, ask Apple at reportaproblem.apple.com), under its rules and any rights the law gives you, including any right to withdraw from a purchase. If something you paid for does not work, contact us as well and we will try to fix it. When a purchase is refunded or charged back, what it unlocked stops, and its unused credits are cancelled.
 
 ## Pro on your phones
 
-Pro is for the person who owns the account and works on up to two phones at a time. When you use a new phone, Pro moves to it and stops on the phone you have not used for longest. Pro can move between phones up to three times in any 30 days; after that it stays on the phones that have it until it can move again. A phone signed in to the Google Play account that bought Pro can normally still get it, within fair limits. If you are stuck, contact us and we will help.
+Pro is for the person who owns the account and works on up to two phones at a time. When you use a new phone, Pro moves to it and stops on the phone you have not used for longest. Pro can move between phones up to three times in any 30 days; after that it stays on the phones that have it until it can move again. A phone signed in to the Google Play account or Apple Account that bought Pro can normally still get it, within fair limits. If you are stuck, contact us and we will help.
 
-Pro works without internet for up to 30 days, after which the app must go online once to confirm it. App versions that are too old to support these rules stop unlocking Pro after a transition period; update the app to keep using it. We may check with Google Play that your copy of Recc is the real one, and Pro may not work in a changed copy.
+Pro works without internet for up to 30 days, after which the app must go online once to confirm it. App versions that are too old to support these rules stop unlocking Pro after a transition period; update the app to keep using it. On Android, we may check with Google Play that your copy of Recc is the real one, and Pro may not work in a changed copy.
 
 ## If you delete your account
 
-Deleting your account deletes our record of your purchases. Unused master credits are lost, and voice tag removals from older app versions cannot be restored. A beat license you bought stays valid for the song you bought it for, so keep your Google Play receipt as proof. An active Pro purchase can normally be restored to a new Recc account on a phone signed in to the Google Play account that paid. Deleting your account does not cancel a subscription or give a refund.
+Deleting your account deletes our record of your purchases. Unused master credits are lost, and voice tag removals from older app versions cannot be restored. A beat license you bought stays valid for the song you bought it for, so keep your store receipt as proof. An active Pro purchase can normally be restored to a new Recc account on a phone signed in to the Google Play account or Apple Account that paid. Deleting your account does not cancel a subscription or give a refund.
 
 ## The app and your files
 
@@ -114,7 +114,7 @@ Your songs are stored on your phone. If you uninstall Recc, clear its data, or l
 
 We may change, add or remove features, and release updates that you need to keep online features working. If we plan to end Recc or a paid feature, we will give reasonable notice where we can, and you keep any refund rights the law gives you.
 
-Recc uses other services, including Google Play, Google and Apple sign-in, AdMob, Supabase and Cloudflare. Their own terms apply to your use of them, and Google or Apple is not responsible for Recc or its support.
+Recc uses other services, including Google Play, the App Store, Google and Apple sign-in, AdMob, Supabase and Cloudflare. Their own terms apply to your use of them, and Google or Apple is not responsible for Recc or its support.
 
 ## Disclaimers and responsibility
 

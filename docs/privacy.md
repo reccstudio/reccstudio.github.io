@@ -6,7 +6,7 @@ permalink: /privacy.html
 
 # Recc Privacy Policy
 
-Effective date: December 26, 2026
+Effective date: December 27, 2026
 
 This Privacy Policy explains how **Martins Osazuwa Osakue** (an independent music producer in Nigeria) and **Yunusa Umar Faruk**, publishing together under the name **Recc Studio** (“we”, “us”), handles information when you use Recc, a mobile recording and mixing studio (“Recc” or the “app”). We decide how and why this information is used (we are the “data controller”). Recc Studio is the app and brand name; it is not a registered company. Privacy and support contact: **reccstudio@gmail.com**.
 
@@ -15,7 +15,7 @@ This Privacy Policy explains how **Martins Osazuwa Osakue** (an independent musi
 - You can record, mix and export without an account. Your songs stay on your phone unless you choose to share or collaborate.
 - Effects, pitch correction, Auto Mix, mastering and share videos are made on your phone. Your audio is not uploaded to make them.
 - We do not sell your recordings, lyrics or personal details, and we do not use your recordings or lyrics for advertising.
-- The free version on Android shows ads from Google AdMob, which collects its own data. Payments are handled by Google Play; we never see your card details.
+- The free version shows ads from Google AdMob, which collects its own data. Payments are handled by Google Play or, on iPhone, by Apple; we never see your card details.
 - You can delete your account at any time, in the app or on the web.
 
 ## Information Recc handles
@@ -26,15 +26,15 @@ This Privacy Policy explains how **Martins Osazuwa Osakue** (an independent musi
 - **Collaboration:** if you invite someone or accept an invite, we process the invite, the names of both artists, the song's name, any note and section you add, track names and settings, the tracks the song's owner sends, and the recordings the collaborator sends back.
 - **Shared mixes:** if you publish a mix, we store its name, description, genre, voice roles and settings with your artist name, and which accounts used it, so that each use is counted once. A shared mix holds settings, not your audio.
 - **Safety:** reports you send, reports about you, the artists you block, and whether an account has been suspended.
-- **Purchases (Android):** Google Play processes payment. To check and deliver a purchase, our server receives the purchase token from the app and asks Google about it. We keep a one-way code (hash) of that token, the product, the Google order number, when it was verified, when a subscription is paid until, unused master credits, whether it was refunded, and, for one-song products, the song's project ID. We do not receive your card or bank details.
+- **Purchases:** Google Play processes payment on Android, and Apple's App Store on iPhone. To check and deliver a purchase, our server receives the purchase token (Android) or the transaction Apple signed (iPhone) from the app and asks Google or Apple about it. On iPhone, your Recc account ID is sent to Apple with the purchase, so that it is given to the right account, and Apple tells our server when a purchase is renewed, refunded or cancelled. We keep a one-way code (hash) of the token or transaction, the product, the Google order number or Apple transaction number, when it was verified, when a subscription is paid until, unused master credits, whether it was refunded, and, for one-song products, the song's project ID. We do not receive your card or bank details.
 - **Free-use limits:** if you are signed in, we store how many free masters, effect unlocks and share videos you have used, with the dates and, where the reward belongs to one song, its project ID. We retain tag-removal records created by earlier app versions with your account.
 - **Free features for new artists:** app versions that offer them give new artists some things free once, such as their first export, their first Balanced master, and every Pro effect for their first 3 exports with them. So that these are given only once, we store a one-way code (hash) that stands for your phone, which of these were used and when, even if you are not signed in. On Android the code is made from your phone's Android ID. On iPhone it is made from a random ID that Recc creates and keeps in the phone's Keychain, where it can remain after you uninstall the app. The ID itself is not sent to us. If you are signed in, we also store how many of these free exports your account has used and when it last used one. We do not store the phone's code together with your account.
-- **Pro phones:** if your account has Pro, we store a one-way code (hash) made from your account ID and your phone's Android ID, the phone's model name, which phone's Google Play account bought Pro, when each was first and last used with Pro, and when Pro moved between phones. We use this only to apply the limit on how many phones one Pro account works on. The Android ID itself is not sent to us. We also ask Google Play (Play Integrity) whether the app on your phone is the real one from Google Play, and keep Google's answer with that code and the dates.
+- **Pro phones:** if your account has Pro, we store a one-way code (hash) made from your account ID and your phone's Android ID, the phone's model name, which phone's Google Play account or Apple Account bought Pro, when each was first and last used with Pro, and when Pro moved between phones. We use this only to apply the limit on how many phones one Pro account works on. The Android ID itself is not sent to us. On Android, we also ask Google Play (Play Integrity) whether the app on your phone is the real one from Google Play, and keep Google's answer with that code and the dates.
 - **Notifications:** if notifications are available on your phone, we store a Firebase notification address for it, its platform (Android or iOS) and your notification choices, even if you are not signed in. If you are signed in, it is linked to your account. We also keep a record of reminders already sent so they are not repeated. Notification text, such as an artist's or song's name, passes through Google's Firebase Cloud Messaging. Song reminders, the weekly recap and plan reminders are planned on your phone; the recordings they count stay there.
 - **Technical and security information:** when the app connects to our services, our providers receive your IP address and basic request and device details, and keep them in their logs for a limited time. To stop abuse of collaboration, support messages, usage reports and free features, we also keep a one-way code made from your IP address, and a count of requests, for a short time. Before telling you that ads are blocked, the app may check from your phone whether it can reach Google's ad servers and common websites; the result is not sent to us.
-- **Advertising data (Android):** see “Ads” below.
+- **Advertising data:** see “Ads” below.
 - **Usage and crash reports:** while **Settings → Privacy → Share usage and crash reports** is on (it is on unless you turn it off), the app sends us which features are used (for example that a take was saved, an export finished, the Pro screen was opened or which effect was applied), crash and error details, the app version, and your phone's model and Android version. These carry a random ID made for this install of the app and, if you are signed in, your account ID. They never include your recordings, lyrics, song names or what you type.
-- **Ad income (Android):** for each ad shown, the amount Google says it paid for that ad, with the same random install ID.
+- **Ad income:** for each ad shown, the amount Google says it paid for that ad, with the same random install ID.
 - **Support:** what you write when you email us or use **Account → Report a problem**, our replies, and the app version and phone model sent with your message.
 - **Codes and gifts:** which promo code you used and when, and Pro time we gave you.
 
@@ -46,10 +46,10 @@ Recc asks for the microphone to record. It records only after you start a record
 
 ## Ads
 
-Recc's Android app uses the Google Mobile Ads SDK (AdMob) to show rewarded ads to people who do not have Pro. The SDK may automatically collect and share your IP address (which can be used to estimate your general location), your interactions with the app and ads (such as app launches, taps and video views), diagnostic and performance information, and device identifiers such as the Android advertising ID and app set ID. Google uses these for showing and measuring ads, analytics and preventing fraud. Depending on your choices and where you live, ads may be personalized.
+Recc uses the Google Mobile Ads SDK (AdMob) to show rewarded ads to people who do not have Pro. The SDK may automatically collect and share your IP address (which can be used to estimate your general location), your interactions with the app and ads (such as app launches, taps and video views), diagnostic and performance information, and device identifiers, such as the advertising ID and app set ID on Android, or identifiers limited to the app or its developer on iPhone. On iPhone, Recc does not ask for permission to track you across other companies' apps and websites, so AdMob does not receive Apple's advertising identifier. Google uses these for showing and measuring ads, analytics and preventing fraud. Depending on your choices and where you live, ads may be personalized.
 
-- Google explains what the SDK collects at https://developers.google.com/admob/android/privacy/play-data-disclosure and how it uses data from apps at https://policies.google.com/technologies/partner-sites
-- Where required, Recc shows Google's consent message before asking for ads. If your region requires it, you can change your answer under **Account → Ad privacy choices**. You can also delete or reset your advertising ID in your Android settings.
+- Google explains what the SDK collects at https://developers.google.com/admob/android/privacy/play-data-disclosure (Android) and https://developers.google.com/admob/ios/privacy/data-disclosure (iPhone), and how it uses data from apps at https://policies.google.com/technologies/partner-sites
+- Where required, Recc shows Google's consent message before asking for ads. If your region requires it, you can change your answer under **Account → Ad privacy choices**. On Android, you can also delete or reset your advertising ID in your phone's settings.
 - We do not send your recordings, lyrics, songs, email address or artist name to AdMob.
 
 ## How and why we use information
@@ -68,7 +68,7 @@ Free-use and Pro phone limits are applied automatically. They affect only those 
 - **Us:** the operator of Recc can see account details (such as email address, artist name, sign-up and last sign-in dates, and Pro status) and reports, to give support and keep Recc safe.
 - **Supabase:** sign-in, database, server functions and the online beat library. Our project is in the European Union (Ireland).
 - **Cloudflare (R2 storage):** profile photos and collaboration audio.
-- **Google:** Google Play (purchases and app checks), Firebase Cloud Messaging (notifications), Google sign-in and AdMob (ads). **Apple:** Apple sign-in, where offered.
+- **Google:** Google Play (purchases and app checks), Firebase Cloud Messaging (notifications), Google sign-in and AdMob (ads). **Apple:** App Store purchases and Apple sign-in, where offered.
 - **Apps and people you share with:** when you share an export, video or backup, the app you pick receives that file under its own privacy policy.
 - **Authorities or others, when the law requires it** or when needed to protect people or legal rights. If Recc is ever transferred to a new owner, information may move with it under this policy, and we will tell you.
 
