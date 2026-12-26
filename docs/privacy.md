@@ -6,7 +6,7 @@ permalink: /privacy.html
 
 # Recc Privacy Policy
 
-Effective date: December 23, 2026
+Effective date: December 26, 2026
 
 This Privacy Policy explains how **Martins Osazuwa Osakue**, an independent music producer in Nigeria publishing the app under the name **Recc Studio** (“we”, “us”), handles information when you use Recc, a mobile recording and mixing studio (“Recc” or the “app”). We decide how and why this information is used (we are the “data controller”). Recc Studio is the app and brand name; it is not a registered company. Privacy and support contact: **reccstudio@gmail.com**.
 
@@ -64,7 +64,7 @@ Free-use and Pro phone limits are applied automatically. They affect only those 
 
 ## Who can see or receive information
 
-- **Other people using Recc:** if you switch on “Open to collabs”, your artist name, bio, genres, location and photo are shown in the artist directory. The directory can be read through the app's public database connection, so treat it as public on the internet. Your email address is not included. People you collaborate with see the names, notes and audio of that collaboration, and may keep copies on their phones. A published mix and your artist name on it are visible to Recc users.
+- **Other people using Recc:** if you switch on “Open to collabs”, your artist name, bio, genres, location and photo are shown in the artist directory. The directory can be read through the app's public database connection, so treat it as public on the internet. Your email address is not included. People you collaborate with see the names, notes and audio of that collaboration, and may keep copies on their phones. A published mix and your artist name on it are visible to Recc users. If you have Pro, a Pro badge is shown next to your artist name.
 - **Us:** the operator of Recc can see account details (such as email address, artist name, sign-up and last sign-in dates, and Pro status) and reports, to give support and keep Recc safe.
 - **Supabase:** sign-in, database, server functions and the online beat library. Our project is in the European Union (Ireland).
 - **Cloudflare (R2 storage):** profile photos and collaboration audio.
