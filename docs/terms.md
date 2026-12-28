@@ -63,7 +63,7 @@ Do not use Recc to:
 
 ## Reports, blocking and moderation
 
-You can report an artist or a shared mix in the app, or email **reccstudio@gmail.com**. You can block an artist: they are then hidden from you, and neither of you can send the other invites, songs or recordings. Content is not checked before it appears. We review reports and may remove content, limit features, or suspend or close accounts where reasonably needed to protect people, enforce these Terms or follow the law. Where we can, we will tell you why. If you think we made a mistake, email us and we will look again.
+You can report an artist or a shared mix in the app, or email **reccstudio@gmail.com**. You can block an artist: they are then hidden from you, and neither of you can send the other invites, songs or recordings. A word filter refuses some offensive words in artist names, bios, preset names, and shared mix names and descriptions. Other content, including pictures and recordings, is not checked before it appears. We review reports and may remove content, limit features, or suspend or close accounts where reasonably needed to protect people, enforce these Terms or follow the law. Where we can, we will tell you why. If you think we made a mistake, email us and we will look again.
 
 **Copyright complaints:** email **reccstudio@gmail.com** with your contact details, the work concerned, where the material is in Recc, and a statement that your report is accurate and that you are the owner or may act for them. We may remove the material and tell the person who posted it, who can reply if they disagree. We may close accounts that repeatedly infringe.
 
