@@ -6,7 +6,7 @@ permalink: /privacy.html
 
 # Recc Privacy Policy
 
-Effective date: December 27, 2026
+Effective date: December 31, 2026
 
 This Privacy Policy explains how **Martins Osazuwa Osakue** (an independent music producer in Nigeria) and **Yunusa Umar Faruk**, publishing together under the name **Recc Studio** (“we”, “us”), handles information when you use Recc, a mobile recording and mixing studio (“Recc” or the “app”). We decide how and why this information is used (we are the “data controller”). Recc Studio is the app and brand name; it is not a registered company. Privacy and support contact: **reccstudio@gmail.com**.
 
@@ -15,7 +15,7 @@ This Privacy Policy explains how **Martins Osazuwa Osakue** (an independent musi
 - You can record, mix and export without an account. Your songs stay on your phone unless you choose to share or collaborate.
 - Effects, pitch correction, Auto Mix, mastering and share videos are made on your phone. Your audio is not uploaded to make them.
 - We do not sell your recordings, lyrics or personal details, and we do not use your recordings or lyrics for advertising.
-- The free version shows ads from Google AdMob, which collects its own data. Payments are handled by Google Play or, on iPhone, by Apple; we never see your card details.
+- The free version shows ads through Google AdMob. On Android, Unity Ads can also supply those ads through AdMob. Both collect their own data. Payments are handled by Google Play or, on iPhone, by Apple; we never see your card details.
 - You can delete your account at any time, in the app or on the web.
 
 ## Information Recc handles
@@ -48,9 +48,11 @@ Recc asks for the microphone to record. It records only after you start a record
 
 Recc uses the Google Mobile Ads SDK (AdMob) to show rewarded ads to people who do not have Pro. The SDK may automatically collect and share your IP address (which can be used to estimate your general location), your interactions with the app and ads (such as app launches, taps and video views), diagnostic and performance information, and device identifiers, such as the advertising ID and app set ID on Android, or identifiers limited to the app or its developer on iPhone. On iPhone, Recc does not ask for permission to track you across other companies' apps and websites, so AdMob does not receive Apple's advertising identifier. Google uses these for showing and measuring ads, analytics and preventing fraud. Depending on your choices and where you live, ads may be personalized.
 
+On Android, AdMob can also let Unity Ads (run by Unity Technologies) compete to supply a rewarded ad. When it does, the Unity Ads SDK in the app may collect your IP address (which can be used to estimate your general location), device identifiers such as the advertising ID, your interactions with ads, ad diagnostics, and how long the app is used. Unity uses these for showing and measuring ads, analytics and preventing fraud. Recc passes your ad privacy choices to Unity: your consent answer in Europe, and your opt-out of the sale or sharing of data for ads in US states that have such laws. Unity explains how it uses this data at https://unity.com/legal/game-player-and-app-user-privacy-policy
+
 - Google explains what the SDK collects at https://developers.google.com/admob/android/privacy/play-data-disclosure (Android) and https://developers.google.com/admob/ios/privacy/data-disclosure (iPhone), and how it uses data from apps at https://policies.google.com/technologies/partner-sites
 - Where required, Recc shows Google's consent message before asking for ads. If your region requires it, you can change your answer at any time under **Settings → Privacy → Ad privacy choices**, with or without an account. If you are signed in, it is also under **Account → Ad privacy choices**. On Android, you can also delete or reset your advertising ID in your phone's settings.
-- We do not send your recordings, lyrics, songs, email address or artist name to AdMob.
+- We do not send your recordings, lyrics, songs, email address or artist name to AdMob or Unity.
 
 ## How and why we use information
 
@@ -68,7 +70,7 @@ Free-use and Pro phone limits are applied automatically. They affect only those 
 - **Us:** the operator of Recc can see account details (such as email address, artist name, sign-up and last sign-in dates, and Pro status) and reports, to give support and keep Recc safe.
 - **Supabase:** sign-in, database, server functions and the online beat library. Our project is in the European Union (Ireland).
 - **Cloudflare (R2 storage):** profile photos and collaboration audio.
-- **Google:** Google Play (purchases and app checks), Firebase Cloud Messaging (notifications), Google sign-in and AdMob (ads). **Apple:** App Store purchases and Apple sign-in, where offered.
+- **Google:** Google Play (purchases and app checks), Firebase Cloud Messaging (notifications), Google sign-in and AdMob (ads). **Unity:** Unity Ads (ads supplied through AdMob, on Android). **Apple:** App Store purchases and Apple sign-in, where offered.
 - **Apps and people you share with:** when you share an export, video or backup, the app you pick receives that file under its own privacy policy.
 - **Authorities or others, when the law requires it** or when needed to protect people or legal rights. If Recc is ever transferred to a new owner, information may move with it under this policy, and we will tell you.
 

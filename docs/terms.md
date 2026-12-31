@@ -6,7 +6,7 @@ permalink: /terms.html
 
 # Recc Terms of Service
 
-Effective date: December 27, 2026
+Effective date: December 31, 2026
 
 These Terms are an agreement between you and **Martins Osazuwa Osakue** (an independent music producer in Nigeria) and **Yunusa Umar Faruk**, publishing together under the app name **Recc Studio** (“we”, “us”). They cover your use of Recc, a mobile recording and mixing studio. “Recc Studio” is the app and brand name; it is not a registered company. Contact: **reccstudio@gmail.com**.
 
@@ -69,7 +69,7 @@ You can report an artist or a shared mix in the app, or email **reccstudio@gmail
 
 ## The free version, ads and rewards
 
-The free version is supported by rewarded ads from Google AdMob. You choose whether to watch one. The app tells you the reward before the ad starts, and you earn it for watching the whole ad, never for clicking it. Rewards have no cash value and cannot be transferred. At the date of these Terms:
+The free version is supported by rewarded ads served through Google AdMob, which on Android may come from Unity Ads. You choose whether to watch one. The app tells you the reward before the ad starts, and you earn it for watching the whole ad, never for clicking it. Rewards have no cash value and cannot be transferred. At the date of these Terms:
 
 - **New artists:** in app versions that offer it, your first plain export and your first Balanced master need no ad, and every Pro effect is free for your first 3 exports or videos that have Pro effects in them. An ad may still be needed to export, as for any free export. After that, your songs still open and play with their Pro effects, but exporting or sharing them with those effects needs Pro or, for each effect, an ad. You can export them without the effects. This is once per person, needs an internet connection, and is not for people who used Recc before it was introduced.
 - **Exports:** one ad opens plain full-song exports for a short time. Newer versions of the app add no voice tag. In older versions, free exports start with a short Recc voice tag, which can be removed from a song in the app. You may release a song that has the tag.
@@ -114,7 +114,7 @@ Your songs are stored on your phone. If you uninstall Recc, clear its data, or l
 
 We may change, add or remove features, and release updates that you need to keep online features working. If we plan to end Recc or a paid feature, we will give reasonable notice where we can, and you keep any refund rights the law gives you.
 
-Recc uses other services, including Google Play, the App Store, Google and Apple sign-in, AdMob, Supabase and Cloudflare. Their own terms apply to your use of them, and Google or Apple is not responsible for Recc or its support.
+Recc uses other services, including Google Play, the App Store, Google and Apple sign-in, AdMob, Unity Ads, Supabase and Cloudflare. Their own terms apply to your use of them, and Google or Apple is not responsible for Recc or its support.
 
 ## Disclaimers and responsibility
 
